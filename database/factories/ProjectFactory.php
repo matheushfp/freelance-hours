@@ -19,7 +19,7 @@ class ProjectFactory extends Factory
     {
         return [
             'title' => fake()->sentence(),
-            'description' => fake()->randomHtml(),
+            'description' => fake()->text(500),
             'status' => fake()->randomElement(['open', 'closed']),
             'technologies' => fake()->randomElements(
                 ['react', 'vue', 'nextjs', 'typescript', 'php', 'java', 'python'],
