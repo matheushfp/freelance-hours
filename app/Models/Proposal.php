@@ -11,6 +11,12 @@ class Proposal extends Model
     /** @use HasFactory<\Database\Factories\ProposalFactory> */
     use HasFactory;
 
+    protected $fillable = [
+        'email',
+        'hours',
+        'user_id',
+    ];
+
     public function project(): BelongsTo
     {
         return $this->belongsTo(Project::class);
