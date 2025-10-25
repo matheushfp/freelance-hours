@@ -15,6 +15,7 @@ class Proposal extends Model
         'email',
         'hours',
         'user_id',
+        'position_status',
     ];
 
     public function project(): BelongsTo

@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Actions\ArrangePositions;
 use App\Models\Project;
 use App\Models\Proposal;
 use App\Models\User;
@@ -39,6 +40,8 @@ class DatabaseSeeder extends Seeder
 
                      $usedUserIds->push($user->id);
                  }
+
+                 ArrangePositions::run($project->id);
              });
     }
 }
